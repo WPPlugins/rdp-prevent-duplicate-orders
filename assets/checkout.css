@@ -1,0 +1,74 @@
+#rdpdo-confirm-wrapper {
+    margin-bottom: 1em;
+    padding: 1em;
+    border: 2px solid #f0ad4e;
+    border-radius: 4px;
+    background: #fffbf0;
+}
+
+#rdpdo-confirm-wrapper[hidden] {
+    display: none;
+}
+
+.rdpdo-confirmation-title {
+    margin: 0 0 0.6em;
+    font-weight: 700;
+    color: #7a4f00;
+}
+
+.rdpdo-confirmation-copy {
+    margin: 0 0 0.75em;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.rdpdo-confirmation-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6em;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.rdpdo-confirmation-input {
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.rdpdo-duplicate-notice { width: 100%; }
+.rdpdo-details-title { margin: 0.6em 0 0.2em; }
+.rdpdo-details { margin: 0.2em 0; color: #555; font-size: 0.95em; }
+.rdpdo-email-note { margin: 0.6em 0 0; font-weight: 600; }
+.rdpdo-instructions { margin: 0.4em 0 0; color: #555; }
+.rdpdo-resend { margin-top: 1.1em; }
+.rdpdo-resend-copy { margin: 0 0 0.5em; color: #555; font-size: 0.9em; }
+
+#rdpdo-resend-btn {
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.85em 1.8em;
+    background: #2271b1;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+#rdpdo-resend-btn:hover:not(:disabled) { background: #135e96; }
+#rdpdo-resend-btn:focus-visible { outline: 3px solid #90c1f5; }
+#rdpdo-resend-btn:disabled { background: #757575; cursor: default; }
+#rdpdo-resend-btn.rdpdo-resend-success { background: #1a7a3f; }
+#rdpdo-resend-msg { margin: 0.5em 0 0; font-size: 0.9em; }
+#rdpdo-resend-msg:empty { margin: 0; }
+.rdpdo-resend-success { color: #1a7a3f; }
+.rdpdo-resend-error { color: #cc1818; }
+
+@media (max-width: 480px) {
+    #rdpdo-resend-btn { display: block; width: 100%; }
+}
